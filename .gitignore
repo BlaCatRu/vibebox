@@ -1,0 +1,6 @@
+# Signing credentials — never commit a keystore or its password.
+tools/ytp-debattery/keystore/*.keystore
+tools/ytp-debattery/keystore/*.env
+
+# Original/patched APKs are large and often device-/account-specific builds.
+*.apk
